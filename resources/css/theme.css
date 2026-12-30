@@ -62,6 +62,7 @@
     --link-color-hover: var(--fgColor-accent);
     --link-color: var(--bs-link-color);
     --link-decoration: var(--bs-link-decoration);
+    --link-decoration-hover: underline;
     --sex-f-bg: var(--data-pink-color-muted);
     --sex-f-fg: var(--data-pink-color-emphasis);
     --sex-m-bg: var(--data-blue-color-muted);
