@@ -28,6 +28,7 @@
  */
 
 :root {
+    /* Bootstrap variables */
     --bs-alert-bg: var(--bgColor-danger-emphasis);
     --bs-body-bg: var(--bgColor-default);
     --bs-body-color: var(--fgColor-default);
@@ -58,7 +59,8 @@
     --bs-secondary-color: var(--fgColor-muted);
     --bs-table-border-color: var(--bs-border-color);
     --bs-tertiary-bg: var(--button-default-bgColor-rest);
-    --dt-html-background: var(--bs-body-bg);
+
+    /* webtrees variables */
     --link-color-hover: var(--fgColor-accent);
     --link-color: var(--bs-link-color);
     --link-decoration: var(--bs-link-decoration);
@@ -71,6 +73,9 @@
     --sex-u-fg: var(--data-gray-color-emphasis);
     --sex-x-bg: var(--data-gray-color-muted);
     --sex-x-fg: var(--data-gray-color-emphasis);
+
+    /* Other variables */
+    --dt-html-background: var(--bs-body-bg);
 }
 
 h1 {
